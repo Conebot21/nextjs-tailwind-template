@@ -1,0 +1,10 @@
+import Hero from '@/components/hero';
+
+export default function HomePage() {
+  return (
+    <div>
+      <Hero />
+      {/* Outras seções podem ser adicionadas aqui */}
+    </div>
+  );
+}
